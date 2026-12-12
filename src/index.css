@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --color-brand-navy: #334472;
+  --color-brand-navy-deep: #243154;
+  --color-brand-navy-ink: #1A243F;
+  --color-brand-orange: #DF8B4B;
+  --color-brand-orange-hover: #C97637;
+  --color-surface-subtle: #F6F8FB;
+  --color-border-hairline: #E2E7F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
